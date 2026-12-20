@@ -1,0 +1,15 @@
+{
+  "name": "yanzhen",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Yanzhen (雁阵) - Cloudflare Worker edge breaker relay and CLI node",
+  "scripts": {
+    "test": "node --test tests/worker.test.mjs",
+    "test:cli": "python3 -m unittest discover -s tests -p 'test_cli*.py'"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "AGPL-3.0-only"
+}

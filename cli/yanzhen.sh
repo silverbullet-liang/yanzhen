@@ -1,0 +1,4 @@
+#!/bin/sh
+# Yanzhen CLI wrapper (Linux / Termux)
+DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+exec python3 "$DIR/yanzhen.py" "$@"
