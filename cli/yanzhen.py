@@ -422,6 +422,9 @@ def cmd_start(args):
     print(f"系统检测：{os_type}")
     print(f"本地监听：127.0.0.1:{port}")
 
+    # Start local server before opening a tunnel.
+    server = start_local_server(port, display, stats)
+
     public_url = args.public_url
     tunnel_proc = None
     if not public_url:
@@ -434,10 +437,8 @@ def cmd_start(args):
             public_url = ""
     if not public_url.startswith("https://"):
         print("公网地址必须是 https://，已退出。")
+        server.shutdown()
         return 2
-
-    # Start local server before health check
-    server = start_local_server(port, display, stats)
     auth_key = args.auth_key or os.environ.get("YANZHEN_AUTH_KEY") or input("授权密钥：").strip()
     try:
         joined = join_worker(worker, auth_key, public_url, os_type)
