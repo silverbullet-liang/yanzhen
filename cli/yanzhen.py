@@ -42,7 +42,7 @@ LEGAL_SUMMARY = """\
 7. 责任：用户应确保参与行为符合所在地法律与网络服务条款；运营方按现状提供，不承担间接损失与第三方索赔。
 8. 协议版本变更时需重新确认。
 
-完整文本见仓库 docs/USER_AGREEMENT.md、PRIVACY_POLICY.md、DISCLAIMER.md。
+完整文本见仓库 docs/USER_AGREEMENT.md、PRIVACY_POLICY.md、DISCLAIMER.md 及对应 .zh-CN.md 中文版。
 输入 AGREE 表示你已阅读、理解并同意上述内容；输入其他内容退出。
 """
 

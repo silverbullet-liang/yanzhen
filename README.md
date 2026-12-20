@@ -77,7 +77,7 @@ On Windows use `yanzhen.cmd`; on Termux use `sh yanzhen.sh`. The first run asks 
 - [Architecture](docs/ARCHITECTURE.md) — signal layout, state machine, action table.
 - [Deploy](docs/DEPLOY.md) — Worker, KV, WAF, Single Redirect setup.
 - [CLI](docs/CLI.md) — install, persistence, tunnels, join, uninstall.
-- [User Agreement](docs/USER_AGREEMENT.md) · [Privacy Policy](docs/PRIVACY_POLICY.md) · [Disclaimer](docs/DISCLAIMER.md)
+- [User Agreement](docs/USER_AGREEMENT.md) ([中文](docs/USER_AGREEMENT.zh-CN.md)) · [Privacy Policy](docs/PRIVACY_POLICY.md) ([中文](docs/PRIVACY_POLICY.zh-CN.md)) · [Disclaimer](docs/DISCLAIMER.md) ([中文](docs/DISCLAIMER.zh-CN.md))
 - [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 
 ## Security notes

@@ -77,7 +77,7 @@ Windows 用 `yanzhen.cmd`，Termux 用 `sh yanzhen.sh`。首次运行会要求�
 - [架构说明](docs/ARCHITECTURE.md) — 信号布局、状态机、动作表。
 - [部署手册](docs/DEPLOY.md) — Worker、KV、WAF、Single Redirect 配置。
 - [CLI 手册](docs/CLI.md) — 安装、持久化、隧道、注册、卸载。
-- [用户协议](docs/USER_AGREEMENT.md) · [隐私政策](docs/PRIVACY_POLICY.md) · [免责声明](docs/DISCLAIMER.md)
+- [用户协议](docs/USER_AGREEMENT.zh-CN.md) · [隐私政策](docs/PRIVACY_POLICY.zh-CN.md) · [免责声明](docs/DISCLAIMER.zh-CN.md)（[English](docs/USER_AGREEMENT.md)）
 - [贡献指南](CONTRIBUTING.md) · [更新日志](CHANGELOG.md)
 
 ## 安全须知
