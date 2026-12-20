@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.1 — 2026-12-20
+
+- License changed from AGPL-3.0 to MIT.
+- README refresh (EN/ZH): banner, dynamic badges, use cases, keywords and star call-to-action.
+- CLI distribution zip updated with bilingual legal docs and LICENSE.
+
 ## v0.1.0 — 2026-12-20
 
 Initial preview.

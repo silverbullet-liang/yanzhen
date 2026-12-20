@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Yanzhen - Edge breaker relay for Cloudflare Workers">
+  <rect width="1280" height="420" fill="#0B1220"/>
+  <rect x="0" y="0" width="12" height="420" fill="#007AFF"/>
+  <g transform="translate(80 90)" fill="none" stroke="#007AFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 10 L86 64 L40 48 L-6 64 Z" fill="#007AFF" stroke="none"/>
+    <path d="M-8 96 L40 126 L88 96"/>
+  </g>
+  <text x="220" y="145" fill="#F9FAFB" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="78" font-weight="700">Yanzhen · 雁阵</text>
+  <text x="224" y="205" fill="#9CA3AF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="30">Cloudflare Worker edge breaker relay + bundled CLI node</text>
+  <text x="224" y="270" fill="#D1D5DB" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24">6-byte report · 32-byte signed signal · edge 302 · manual recovery</text>
+  <text x="224" y="330" fill="#007AFF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="22">github.com/silverbullet-liang/yanzhen</text>
+</svg>
