@@ -103,7 +103,6 @@ Windows 用 `yanzhen.cmd`，Termux 用 `sh yanzhen.sh`。首次运行会要求�
 
 ## 社区
 
-- 站点：https://kimi-game-rank.de5.net
 - 仓库：https://github.com/silverbullet-liang/yanzhen
 - 如果它哪天救了你的站，点个 Star 能让更多人看到。
 

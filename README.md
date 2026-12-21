@@ -103,7 +103,6 @@ Display content lives in Worker config under `display`; the CLI fetches it from 
 
 ## Community
 
-- Site: https://kimi-game-rank.de5.net
 - Repository: https://github.com/silverbullet-liang/yanzhen
 - If this saves your site someday, a star helps others find it.
 

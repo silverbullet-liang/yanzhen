@@ -20,9 +20,7 @@
     "subtitle": "稍后自动恢复",
     "body": "站点正在恢复中，请稍后再试。",
     "theme": "light",
-    "links": [
-      { "label": "返回首页", "href": "https://kimi-game-rank.de5.net" }
-    ],
+    "links": [],
     "html": ""
   },
   "actions": {
